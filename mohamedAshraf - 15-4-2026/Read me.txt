@@ -1,0 +1,8 @@
+
+⚙️ How to Run
+
+▶ To run the project, open the folder in VS code, then follow next steps
+1- npm install
+2- npm install -g serve
+3- npx serve .
+
